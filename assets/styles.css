@@ -1,0 +1,8 @@
+body { background-color: #f8f9fa; }
+.top-info-bar { background:#343a40; }
+.btn-pink { background:#ff4da6; color:white; }
+.btn-pink:hover { background:#e64495; color:white; }
+.site-footer { background:#000; }
+.site-footer .social-link { color:#9cc; text-decoration:none; }
+.site-footer .social-link:hover { color:#fff; }
+.card-product img { object-fit: cover; height: 150px; }
